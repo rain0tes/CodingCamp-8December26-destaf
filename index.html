@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Commissioner:wght@100..900&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lora:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Space+Grotesk:wght@300..700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Expense &amp; Budget Visualizer</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="js/app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-wrapper">
+      <header>
+        <h1>Expense Tracker</h1>
+        <div class="header-controls">
+          <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle dark mode" title="Toggle dark/light mode">
+            <span class="theme-icon">🌙</span>
+          </button>
+        </div>
+        <div class="balance-card">
+          <span id="total-balance">Rp0</span>
+        </div>
+      </header>
+
+      <main class="grid-layout">
+        <section class="form-section">
+          <form id="transaction-form">
+            <input id="item-name" type="text" placeholder="Item name" />
+            <input id="item-amount" type="number" min="1" step="1" placeholder="Amount (Rp)" />
+            <select id="item-category">
+              <option value="">Select category</option>
+              <option value="Food">Food</option>
+              <option value="Transport">Transport</option>
+              <option value="Fun">Fun</option>
+            </select>
+            <button type="submit">Add</button>
+          </form>
+          <p id="form-error" class="error hidden"></p>
+
+          <!-- Spending limit control -->
+          <div class="limit-control">
+            <label for="spending-limit" class="limit-label">Over-limit alert (Rp)</label>
+            <input
+              id="spending-limit"
+              type="number"
+              min="0"
+              step="1"
+              placeholder="e.g. 100000"
+              class="limit-input"
+            />
+          </div>
+        </section>
+
+        <section class="chart-section">
+          <canvas id="expense-chart"></canvas>
+          <p id="chart-empty" class="hidden">No data yet</p>
+        </section>
+
+        <section class="list-section">
+          <!-- Sort control -->
+          <div class="list-toolbar">
+            <label for="sort-select" class="sort-label">Sort:</label>
+            <select id="sort-select" class="sort-select">
+              <option value="default">Default (Newest)</option>
+              <option value="amount-desc">Amount: High to Low</option>
+              <option value="amount-asc">Amount: Low to High</option>
+              <option value="category-az">Category (A–Z)</option>
+            </select>
+          </div>
+          <ul id="transaction-list"></ul>
+          <p id="list-empty" class="hidden">No transactions yet</p>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

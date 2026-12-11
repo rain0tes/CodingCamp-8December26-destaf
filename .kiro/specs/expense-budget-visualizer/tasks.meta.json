@@ -1,0 +1,342 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Create the folder structure: `css/` and `js/` directories at the workspace root": [
+      {
+        "executionId": "a38cbfbe-1649-4b74-820d-4909844a2186",
+        "chatSessionId": "sess_111a64e0-3625-4d8b-8ca4-91cc3afe77e3",
+        "timestamp": 1796991716938
+      },
+      {
+        "executionId": "a38cbfbe-1649-4b74-820d-4909844a2186",
+        "chatSessionId": "sess_111a64e0-3625-4d8b-8ca4-91cc3afe77e3",
+        "timestamp": 1796991786236
+      }
+    ],
+    "1.2 Create `index.html` with the semantic HTML skeleton — `<header>` (balance card), `<main class=\"grid-layout\">` containing `.form-section`, `.chart-section`, and `.list-section` — and link `css/style.css`, the Chart.js CDN, and defer `js/app.js`": [
+      {
+        "executionId": "9f935903-7c35-4d76-a2d4-b204517ef347",
+        "chatSessionId": "sess_5d5dbd67-1371-4f48-b6f3-ac8b3b57457f",
+        "timestamp": 1796991799588
+      },
+      {
+        "executionId": "9f935903-7c35-4d76-a2d4-b204517ef347",
+        "chatSessionId": "sess_5d5dbd67-1371-4f48-b6f3-ac8b3b57457f",
+        "timestamp": 1796991827658
+      }
+    ],
+    "1. Project scaffolding": [
+      {
+        "executionId": "9f935903-7c35-4d76-a2d4-b204517ef347",
+        "chatSessionId": "sess_5d5dbd67-1371-4f48-b6f3-ac8b3b57457f",
+        "timestamp": 1796991827802
+      }
+    ],
+    "2.1 Define CSS custom properties for the palette subset (background `#F5F0E8`, surface `#E8E0D0`, accent `#C8A951`, Food `#C0392B`, Transport `#2980B9`, Fun `#7D9B76`, text `#3D2B1F`)": [
+      {
+        "executionId": "e1067dd9-9fde-4b53-a471-20e4c78692fc",
+        "chatSessionId": "sess_3604714c-c324-4e60-9517-f7572d707f5d",
+        "timestamp": 1796991866543
+      },
+      {
+        "executionId": "e1067dd9-9fde-4b53-a471-20e4c78692fc",
+        "chatSessionId": "sess_3604714c-c324-4e60-9517-f7572d707f5d",
+        "timestamp": 1796991890951
+      }
+    ],
+    "2.2 Implement CSS reset, base typography, and body background using palette variables": [
+      {
+        "executionId": "4e3dc1ce-270d-487d-8379-c122ec4b4394",
+        "chatSessionId": "sess_99fc75bb-0692-4887-8d49-058cefecedba",
+        "timestamp": 1796991904608
+      },
+      {
+        "executionId": "4e3dc1ce-270d-487d-8379-c122ec4b4394",
+        "chatSessionId": "sess_99fc75bb-0692-4887-8d49-058cefecedba",
+        "timestamp": 1796991936607
+      }
+    ],
+    "2.3 Style the balance card as a full-width prominent header element": [
+      {
+        "executionId": "0ba9bcd2-046a-4596-942c-a68b60416fac",
+        "chatSessionId": "sess_fc959a7f-06e6-49ee-80b5-08f4a91a5b77",
+        "timestamp": 1796991949165
+      },
+      {
+        "executionId": "0ba9bcd2-046a-4596-942c-a68b60416fac",
+        "chatSessionId": "sess_fc959a7f-06e6-49ee-80b5-08f4a91a5b77",
+        "timestamp": 1796991983747
+      }
+    ],
+    "2.4 Implement the two-column CSS Grid layout for desktop and single-column stack for mobile (≤640 px)": [
+      {
+        "executionId": "742a3ad1-4d98-4e90-a024-9c6c8aa5542e",
+        "chatSessionId": "sess_efe9dfb8-c881-4ee8-abde-e7d3477e17ab",
+        "timestamp": 1796992098533
+      },
+      {
+        "executionId": "742a3ad1-4d98-4e90-a024-9c6c8aa5542e",
+        "chatSessionId": "sess_efe9dfb8-c881-4ee8-abde-e7d3477e17ab",
+        "timestamp": 1796992128974
+      }
+    ],
+    "2.5 Style the Input Form: field spacing, focus rings, submit button with accent color, inline error message": [
+      {
+        "executionId": "770f1273-02a0-482d-8a34-0a49d9f1a833",
+        "chatSessionId": "sess_9d9da04a-60e1-44a2-adce-2f6924336e51",
+        "timestamp": 1796992142358
+      },
+      {
+        "executionId": "770f1273-02a0-482d-8a34-0a49d9f1a833",
+        "chatSessionId": "sess_9d9da04a-60e1-44a2-adce-2f6924336e51",
+        "timestamp": 1796992172848
+      }
+    ],
+    "2.6 Style the Transaction List: scrollable container, each row with name/amount/category chip colored by category, and a delete button": [
+      {
+        "executionId": "60ecd420-9693-4e93-bdf5-468504dec287",
+        "chatSessionId": "sess_57b77975-3175-49fe-bf9a-5580dd108042",
+        "timestamp": 1796992186233
+      },
+      {
+        "executionId": "60ecd420-9693-4e93-bdf5-468504dec287",
+        "chatSessionId": "sess_57b77975-3175-49fe-bf9a-5580dd108042",
+        "timestamp": 1796992219571
+      }
+    ],
+    "2.7 Style the chart section and all empty-state messages": [
+      {
+        "executionId": "bdfa6ff9-babe-469c-9b55-fb34bf4457a3",
+        "chatSessionId": "sess_b0e7985d-51de-4ea9-9bc0-243268c70d58",
+        "timestamp": 1796992234354
+      },
+      {
+        "executionId": "bdfa6ff9-babe-469c-9b55-fb34bf4457a3",
+        "chatSessionId": "sess_b0e7985d-51de-4ea9-9bc0-243268c70d58",
+        "timestamp": 1796992268074
+      }
+    ],
+    "2. CSS — base styles and Le Corbusier palette": [
+      {
+        "executionId": "bdfa6ff9-babe-469c-9b55-fb34bf4457a3",
+        "chatSessionId": "sess_b0e7985d-51de-4ea9-9bc0-243268c70d58",
+        "timestamp": 1796992268204
+      }
+    ],
+    "3.1 Implement `loadTransactions()`: parse JSON from `localStorage` key `ebv_transactions`; return `[]` on missing key or parse error": [
+      {
+        "executionId": "0780e5e6-b680-49db-89d5-5a50e246edf4",
+        "chatSessionId": "sess_eeae3f1b-d7b3-4691-b228-05e1017d8431",
+        "timestamp": 1796992325004
+      },
+      {
+        "executionId": "0780e5e6-b680-49db-89d5-5a50e246edf4",
+        "chatSessionId": "sess_eeae3f1b-d7b3-4691-b228-05e1017d8431",
+        "timestamp": 1796992351078
+      }
+    ],
+    "3.2 Implement `saveTransactions(arr)`: JSON-serialize and write to `localStorage`; catch quota errors silently": [
+      {
+        "executionId": "49eeb972-3b74-4874-a6b8-5cc7bbc3e55f",
+        "chatSessionId": "sess_b8fed427-c306-4268-981d-861f3d4bad0d",
+        "timestamp": 1796992361815
+      },
+      {
+        "executionId": "49eeb972-3b74-4874-a6b8-5cc7bbc3e55f",
+        "chatSessionId": "sess_b8fed427-c306-4268-981d-861f3d4bad0d",
+        "timestamp": 1796992390249
+      }
+    ],
+    "3.3 Implement `addTransaction(name, amount, category)`: generate UUID via `crypto.randomUUID()`, push to array, call `saveTransactions`, call `renderAll`": [
+      {
+        "executionId": "c5bae3be-8347-4d30-b732-51c296ee80f1",
+        "chatSessionId": "sess_2f0ec1d1-072f-4c4d-8b54-f6da19d5f930",
+        "timestamp": 1796992404133
+      },
+      {
+        "executionId": "c5bae3be-8347-4d30-b732-51c296ee80f1",
+        "chatSessionId": "sess_2f0ec1d1-072f-4c4d-8b54-f6da19d5f930",
+        "timestamp": 1796992442233
+      }
+    ],
+    "3.4 Implement `deleteTransaction(id)`: filter array by id, call `saveTransactions`, call `renderAll`": [
+      {
+        "executionId": "a0629129-cd8d-4d92-b25e-eeaa66622ec9",
+        "chatSessionId": "sess_5fae5236-b9ab-4cc5-b0cd-fe555a860a56",
+        "timestamp": 1796992456500
+      },
+      {
+        "executionId": "a0629129-cd8d-4d92-b25e-eeaa66622ec9",
+        "chatSessionId": "sess_5fae5236-b9ab-4cc5-b0cd-fe555a860a56",
+        "timestamp": 1796992477390
+      }
+    ],
+    "3. JavaScript — data layer": [
+      {
+        "executionId": "a0629129-cd8d-4d92-b25e-eeaa66622ec9",
+        "chatSessionId": "sess_5fae5236-b9ab-4cc5-b0cd-fe555a860a56",
+        "timestamp": 1796992477540
+      }
+    ],
+    "4.1 Implement `validateForm()`: verify Item Name non-empty, Amount > 0, Category selected; return `{ valid, error }` without side effects": [
+      {
+        "executionId": "70d29c85-f1c9-4020-9775-c0194fb4b421",
+        "chatSessionId": "sess_3cc2b9d8-d253-44be-8bd5-8810a8a090dc",
+        "timestamp": 1796992636694
+      },
+      {
+        "executionId": "70d29c85-f1c9-4020-9775-c0194fb4b421",
+        "chatSessionId": "sess_3cc2b9d8-d253-44be-8bd5-8810a8a090dc",
+        "timestamp": 1796992670953
+      }
+    ],
+    "4.2 Wire form `submit` event: call `validateForm()`; if invalid display `#form-error` and return early; if valid call `addTransaction` and clear all fields": [
+      {
+        "executionId": "f927bd95-b93f-40e9-a951-c175fd561d46",
+        "chatSessionId": "sess_fe175fef-483b-4ba6-baee-c0ce1f8590f1",
+        "timestamp": 1796992685215
+      },
+      {
+        "executionId": "f927bd95-b93f-40e9-a951-c175fd561d46",
+        "chatSessionId": "sess_fe175fef-483b-4ba6-baee-c0ce1f8590f1",
+        "timestamp": 1796992720149
+      }
+    ],
+    "4. JavaScript — validation": [
+      {
+        "executionId": "f927bd95-b93f-40e9-a951-c175fd561d46",
+        "chatSessionId": "sess_fe175fef-483b-4ba6-baee-c0ce1f8590f1",
+        "timestamp": 1796992720287
+      }
+    ],
+    "5.1 Implement `renderBalance()`: sum all amounts, format as currency (e.g. `$12.50`), write to `#total-balance`; show `$0.00` when the array is empty": [
+      {
+        "executionId": "2f4622f1-6246-49d4-a472-02d1d2bc92f1",
+        "chatSessionId": "sess_8a38216f-ceb2-4b4b-b24f-cb614df40eb8",
+        "timestamp": 1796992734793
+      },
+      {
+        "executionId": "2f4622f1-6246-49d4-a472-02d1d2bc92f1",
+        "chatSessionId": "sess_8a38216f-ceb2-4b4b-b24f-cb614df40eb8",
+        "timestamp": 1796992765986
+      }
+    ],
+    "5.2 Implement `renderList()`: rebuild `<ul id=\"transaction-list\">` from the array newest-first; each `<li>` shows name, formatted amount, category chip, and a delete button wired to `deleteTransaction(id)`; toggle `#list-empty` visibility": [
+      {
+        "executionId": "6bcac1a7-02ee-4c8c-8f25-5a10a1b98026",
+        "chatSessionId": "sess_3c635481-f1d0-4cbc-90e6-bbd29a939071",
+        "timestamp": 1796992779825
+      },
+      {
+        "executionId": "6bcac1a7-02ee-4c8c-8f25-5a10a1b98026",
+        "chatSessionId": "sess_3c635481-f1d0-4cbc-90e6-bbd29a939071",
+        "timestamp": 1796992816158
+      }
+    ],
+    "5.3 Implement `renderChart()`: aggregate amounts by category; update the existing Chart.js instance's `data.datasets[0].data` and call `chart.update()`; toggle `#chart-empty` and canvas visibility when no transactions exist": [
+      {
+        "executionId": "b17ff463-effb-4659-be00-e0c3ddf15ae4",
+        "chatSessionId": "sess_85caf573-be56-41cf-acbb-f4448d460255",
+        "timestamp": 1796992993894
+      },
+      {
+        "executionId": "b17ff463-effb-4659-be00-e0c3ddf15ae4",
+        "chatSessionId": "sess_85caf573-be56-41cf-acbb-f4448d460255",
+        "timestamp": 1796993033727
+      }
+    ],
+    "5.4 Implement `renderAll()` calling `renderBalance`, `renderList`, and `renderChart` in sequence": [
+      {
+        "executionId": "44dedfd6-45e2-49c8-b867-a88770e02329",
+        "chatSessionId": "sess_9f365c36-b55a-4ccc-8001-53fefe145bc3",
+        "timestamp": 1796993046344
+      },
+      {
+        "executionId": "44dedfd6-45e2-49c8-b867-a88770e02329",
+        "chatSessionId": "sess_9f365c36-b55a-4ccc-8001-53fefe145bc3",
+        "timestamp": 1796993064177
+      }
+    ],
+    "5. JavaScript — rendering": [
+      {
+        "executionId": "44dedfd6-45e2-49c8-b867-a88770e02329",
+        "chatSessionId": "sess_9f365c36-b55a-4ccc-8001-53fefe145bc3",
+        "timestamp": 1796993064282
+      }
+    ],
+    "6.1 On `DOMContentLoaded`: create a Chart.js `Pie` instance on `#expense-chart` with Food/Transport/Fun segment colors from the Le Corbusier palette; store the reference in a module-level variable": [
+      {
+        "executionId": "ba2226ac-cf5e-407d-9fde-5276e83b5db1",
+        "chatSessionId": "sess_6ffab078-c6da-4c5f-84fb-b95de894e56e",
+        "timestamp": 1796993136655
+      },
+      {
+        "executionId": "ba2226ac-cf5e-407d-9fde-5276e83b5db1",
+        "chatSessionId": "sess_6ffab078-c6da-4c5f-84fb-b95de894e56e",
+        "timestamp": 1796993165546
+      }
+    ],
+    "7.3 Verify persistence: add transactions → reload → confirm data survives; delete transactions → reload → confirm removals persist": [
+      {
+        "executionId": "a88d13f9-0b3e-4761-9923-7b6e498fcaf2",
+        "chatSessionId": "sess_541ff16f-9d7c-4508-bb70-a03707257006",
+        "timestamp": 1796993179386
+      },
+      {
+        "executionId": "a88d13f9-0b3e-4761-9923-7b6e498fcaf2",
+        "chatSessionId": "sess_541ff16f-9d7c-4508-bb70-a03707257006",
+        "timestamp": 1796993237477
+      }
+    ],
+    "6.2 Call `loadTransactions()` then `renderAll()` on boot to restore persisted state into the UI": [
+      {
+        "executionId": "76968634-9688-4cd4-ab93-33966d91b719",
+        "chatSessionId": "sess_4e08f8f3-65a8-403b-ab0d-b6a13730c5e8",
+        "timestamp": 1796993252904
+      },
+      {
+        "executionId": "76968634-9688-4cd4-ab93-33966d91b719",
+        "chatSessionId": "sess_4e08f8f3-65a8-403b-ab0d-b6a13730c5e8",
+        "timestamp": 1796993270981
+      }
+    ],
+    "6. JavaScript — chart initialization and boot": [
+      {
+        "executionId": "76968634-9688-4cd4-ab93-33966d91b719",
+        "chatSessionId": "sess_4e08f8f3-65a8-403b-ab0d-b6a13730c5e8",
+        "timestamp": 1796993271081
+      }
+    ],
+    "7.1 Smoke-test all acceptance criteria in Chrome, Firefox, Edge, and Safari": [
+      {
+        "executionId": "b744ba03-0f7c-4738-b31c-58effe638d39",
+        "chatSessionId": "sess_4454ac2b-e8c7-4bcd-ab8b-24d6ef166b79",
+        "timestamp": 1796993285024
+      },
+      {
+        "executionId": "b744ba03-0f7c-4738-b31c-58effe638d39",
+        "chatSessionId": "sess_4454ac2b-e8c7-4bcd-ab8b-24d6ef166b79",
+        "timestamp": 1796993373084
+      }
+    ],
+    "7.2 Test responsive layout at 320 px, 375 px, 768 px, and 1280 px viewport widths using browser DevTools": [
+      {
+        "executionId": "e0140063-5f59-4ec7-8f75-56a6473aba59",
+        "chatSessionId": "sess_657ad534-77d8-419b-8381-6a6739e7afc1",
+        "timestamp": 1796993385946
+      },
+      {
+        "executionId": "e0140063-5f59-4ec7-8f75-56a6473aba59",
+        "chatSessionId": "sess_657ad534-77d8-419b-8381-6a6739e7afc1",
+        "timestamp": 1796993432528
+      }
+    ],
+    "7. Cross-browser and responsive verification (manual)": [
+      {
+        "executionId": "e0140063-5f59-4ec7-8f75-56a6473aba59",
+        "chatSessionId": "sess_657ad534-77d8-419b-8381-6a6739e7afc1",
+        "timestamp": 1796993432838
+      }
+    ]
+  }
+}

@@ -1,0 +1,582 @@
+/* =========================================================
+   CSS Custom Properties — Light Mode (default)
+   ========================================================= */
+:root {
+  --color-bg:        #F5F0E8;
+  --color-surface:   #E8E0D0;
+  --color-accent:    #C8A951;
+  --color-food:      #C0392B;
+  --color-transport: #2980B9;
+  --color-fun:       #7D9B76;
+  --color-text:      #3D2B1F;
+
+  /* Over-limit highlight */
+  --color-over-limit-bg:     rgba(192, 57, 43, 0.08);
+  --color-over-limit-border: #C0392B;
+  --color-over-limit-badge:  #C0392B;
+}
+
+/* =========================================================
+   Dark Mode — toggled via data-theme="dark" on <html>
+   ========================================================= */
+[data-theme="dark"] {
+  --color-bg:        #1A1410;
+  --color-surface:   #2A211A;
+  --color-accent:    #D4AF37;
+  --color-food:      #E05A4D;
+  --color-transport: #4A9ED4;
+  --color-fun:       #8FBC85;
+  --color-text:      #F0E8DC;
+
+  --color-over-limit-bg:     rgba(224, 90, 77, 0.15);
+  --color-over-limit-border: #E05A4D;
+  --color-over-limit-badge:  #E05A4D;
+}
+
+/* =========================================================
+   CSS Reset — minimal modern reset
+   ========================================================= */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  appearance: none;
+  -webkit-appearance: none;
+  background: transparent;
+  border: none;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* =========================================================
+   Base typography
+   ========================================================= */
+body {
+  font-family: 'Archivo', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  /* Smooth theme transitions */
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--color-text);
+  font-family: 'Fraunces', serif;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+
+/* =========================================================
+   Link and input base normalization
+   ========================================================= */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+input,
+select,
+textarea,
+button {
+  color: var(--color-text);
+  font-family: inherit;
+  font-size: 0.9rem;
+  line-height: inherit;
+}
+
+/* =========================================================
+   Header & Balance Card
+   Requirements: 3.1, 6.5
+   ========================================================= */
+header {
+  width: 100%;
+  background-color: var(--color-surface);
+  padding: 1.5rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  border-bottom: 3px solid var(--color-accent);
+  transition: background-color 0.25s ease;
+}
+
+header h1 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-text);
+  letter-spacing: 0.02em;
+}
+
+/* Groups the theme-toggle so it doesn't stretch the header */
+.header-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+
+/* =========================================================
+   Theme Toggle Button
+   ========================================================= */
+.theme-toggle-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  border: 1.5px solid var(--color-accent);
+  background-color: var(--color-bg);
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.1s ease;
+  flex-shrink: 0;
+}
+
+.theme-toggle-btn:hover {
+  background-color: var(--color-surface);
+}
+
+.theme-toggle-btn:active {
+  transform: scale(0.92);
+}
+
+.theme-toggle-btn:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(200, 169, 81, 0.4);
+}
+
+.theme-icon {
+  line-height: 1;
+  pointer-events: none;
+}
+
+/* =========================================================
+   Balance Card
+   ========================================================= */
+.balance-card {
+  background-color: var(--color-bg);
+  border: 2px solid var(--color-accent);
+  border-radius: 0.75rem;
+  padding: 0.75rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.25rem;
+  transition: background-color 0.25s ease;
+}
+
+.balance-card::before {
+  content: "Total Balance";
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+#total-balance {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: var(--color-text);
+  line-height: 1;
+  letter-spacing: -0.01em;
+}
+
+/* =========================================================
+   Main Grid Layout
+   Requirements: 6.2 — responsive from 320 px to desktop
+   ========================================================= */
+.grid-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto;
+  gap: 1.5rem;
+  padding: 1.5rem 2rem;
+}
+
+.form-section {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.chart-section {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.list-section {
+  grid-column: 1 / -1;
+  grid-row: 2;
+}
+
+@media (max-width: 640px) {
+  header {
+    padding: 1rem;
+    flex-wrap: wrap;
+  }
+
+  #total-balance {
+    font-size: 1.2rem;
+  }
+
+  .grid-layout {
+    grid-template-columns: 1fr;
+    padding: 1rem;
+    gap: 1rem;
+  }
+
+  .form-section,
+  .chart-section,
+  .list-section {
+    grid-column: 1;
+  }
+
+  .form-section  { grid-row: 1; }
+  .chart-section { grid-row: 2; }
+  .list-section  { grid-row: 3; }
+
+  #item-name,
+  #item-amount,
+  #item-category,
+  #transaction-form button[type="submit"] {
+    min-height: 44px;
+  }
+
+  .btn-delete {
+    min-height: 44px;
+    min-width: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+/* =========================================================
+   Utility
+   ========================================================= */
+.hidden {
+  display: none !important;
+}
+
+/* =========================================================
+   Input Form
+   Requirements: 1.1, 1.3
+   ========================================================= */
+#transaction-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+#item-name,
+#item-amount,
+#item-category {
+  width: 100%;
+  padding: 0.625rem 0.875rem;
+  background-color: var(--color-bg);
+  border: 1.5px solid var(--color-surface);
+  border-radius: 0.5rem;
+  color: var(--color-text);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.25s ease;
+}
+
+#item-name:focus,
+#item-amount:focus,
+#item-category:focus {
+  outline: none;
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 3px rgba(200, 169, 81, 0.25);
+}
+
+#item-category {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%233D2B1F' stroke-width='1.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.875rem center;
+  padding-right: 2.25rem;
+  cursor: pointer;
+}
+
+[data-theme="dark"] #item-category {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23F0E8DC' stroke-width='1.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+
+#transaction-form button[type="submit"] {
+  padding: 0.625rem 1.25rem;
+  background-color: var(--color-accent);
+  color: #fff;
+  font-weight: 600;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+  letter-spacing: 0.02em;
+}
+
+#transaction-form button[type="submit"]:hover {
+  background-color: #b5942e;
+}
+
+#transaction-form button[type="submit"]:active {
+  background-color: #9e7f22;
+  transform: translateY(1px);
+}
+
+#transaction-form button[type="submit"]:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(200, 169, 81, 0.4);
+}
+
+#form-error {
+  margin-top: 0.25rem;
+  padding: 0.5rem 0.75rem;
+  background-color: rgba(192, 57, 43, 0.08);
+  border-left: 3px solid var(--color-food);
+  border-radius: 0.25rem;
+  color: var(--color-food);
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+/* =========================================================
+   Spending Limit Control
+   ========================================================= */
+.limit-control {
+  margin-top: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.limit-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+.limit-input {
+  width: 100%;
+  padding: 0.5rem 0.875rem;
+  background-color: var(--color-bg);
+  border: 1.5px dashed var(--color-accent);
+  border-radius: 0.5rem;
+  color: var(--color-text);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.25s ease;
+}
+
+.limit-input:focus {
+  outline: none;
+  border-style: solid;
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 3px rgba(200, 169, 81, 0.25);
+}
+
+/* =========================================================
+   List Toolbar — sort control
+   ========================================================= */
+.list-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  margin-bottom: 0.75rem;
+}
+
+.sort-label {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--color-text);
+  opacity: 0.75;
+  white-space: nowrap;
+}
+
+.sort-select {
+  padding: 0.375rem 2rem 0.375rem 0.75rem;
+  background-color: var(--color-surface);
+  border: 1.5px solid var(--color-surface);
+  border-radius: 0.375rem;
+  color: var(--color-text);
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.25s ease;
+  /* custom arrow */
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%233D2B1F' stroke-width='1.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.6rem center;
+}
+
+[data-theme="dark"] .sort-select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%23F0E8DC' stroke-width='1.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+
+.sort-select:focus {
+  outline: none;
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 3px rgba(200, 169, 81, 0.25);
+}
+
+/* =========================================================
+   Transaction List
+   Requirements: 2.2, 4.5
+   ========================================================= */
+.list-section {
+  max-height: 460px;
+  overflow-y: auto;
+}
+
+#transaction-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#transaction-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 0.5rem;
+  border-bottom: 1px solid var(--color-surface);
+  border-radius: 0.375rem;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+#transaction-list li:last-child {
+  border-bottom: none;
+}
+
+/* Item name — grows to fill remaining space */
+.transaction-name {
+  flex: 1;
+  font-size: 0.9375rem;
+  color: var(--color-text);
+  word-break: break-word;
+}
+
+/* Amount */
+.transaction-amount {
+  font-weight: 700;
+  font-size: 0.9375rem;
+  color: var(--color-text);
+  white-space: nowrap;
+}
+
+/* Category chip */
+.category-chip {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+  color: #fff;
+}
+
+/* =========================================================
+   Over-Limit Highlight
+   ========================================================= */
+.transaction-item.over-limit {
+  background-color: var(--color-over-limit-bg);
+  border-bottom-color: var(--color-over-limit-border) !important;
+  box-shadow: inset 3px 0 0 var(--color-over-limit-border);
+  padding-left: 0.75rem;
+}
+
+.over-limit-badge {
+  display: inline-block;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: #fff;
+  background-color: var(--color-over-limit-badge);
+  flex-shrink: 0;
+}
+
+/* =========================================================
+   Delete Button
+   ========================================================= */
+.delete-btn {
+  flex-shrink: 0;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--color-food);
+  border: 1px solid transparent;
+  border-radius: 0.375rem;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+  line-height: 1;
+}
+
+.delete-btn:hover {
+  background-color: rgba(192, 57, 43, 0.08);
+  border-color: var(--color-food);
+}
+
+.delete-btn:active {
+  background-color: rgba(192, 57, 43, 0.18);
+}
+
+.delete-btn:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(192, 57, 43, 0.3);
+}
+
+/* =========================================================
+   Chart Section & Empty-State Messages
+   Requirements: 4.3
+   ========================================================= */
+.chart-section {
+  background-color: var(--color-surface);
+  border-radius: 0.75rem;
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 260px;
+  transition: background-color 0.25s ease;
+}
+
+#expense-chart {
+  width: 100% !important;
+  max-width: 320px;
+}
+
+#chart-empty,
+#list-empty {
+  color: var(--color-text);
+  opacity: 0.55;
+  font-size: 0.875rem;
+  font-style: italic;
+  text-align: center;
+  padding: 1.5rem 0.75rem;
+  line-height: 1.6;
+}
